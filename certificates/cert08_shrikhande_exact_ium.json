@@ -1,0 +1,13 @@
+{
+  "all_transition_probs_exact_1_over_n": "1/16",
+  "hadamard_involution_unitary": true,
+  "ium_time": "pi/4",
+  "k": 6,
+  "k4_cliques_l24": 8,
+  "k4_cliques_shrikhande": 0,
+  "n": 16,
+  "projector_idempotent": true,
+  "r": 2,
+  "s": -2,
+  "theorem_tag": "Theorem 3 (Shrikhande Non-Isomorphic Cospectral Twin Exact IUM)"
+}

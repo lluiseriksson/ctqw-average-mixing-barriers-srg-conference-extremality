@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this work, please use the metadata below."
+title: "Universal Average-Mixing Barriers, Conference-Graph Extremality, and Exact Diophantine Uniformization for Continuous-Time Quantum Walks on Strongly Regular Graphs"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+date-released: "2026-11-27"
+version: "1.0.0"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/ctqw-average-mixing-barriers-srg-conference-extremality"
+keywords:
+  - continuous-time quantum walks
+  - average mixing matrix
+  - strongly regular graphs
+  - conference graphs
+  - uniform average mixing
+  - instantaneous uniform mixing
+  - ternary Golay graph
+  - Lean 4 formal verification

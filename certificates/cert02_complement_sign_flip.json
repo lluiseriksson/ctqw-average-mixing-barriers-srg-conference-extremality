@@ -1,0 +1,41 @@
+{
+  "pairs": [
+    {
+      "M_diag_shared": "21/50",
+      "graph": "Petersen",
+      "imbalance_G": "1/15",
+      "imbalance_Gc": "-1/15"
+    },
+    {
+      "M_diag_shared": "107/225",
+      "graph": "GQ(2,2)",
+      "imbalance_G": "1/120",
+      "imbalance_Gc": "-1/120"
+    },
+    {
+      "M_diag_shared": "63/128",
+      "graph": "Clebsch",
+      "imbalance_G": "1/32",
+      "imbalance_Gc": "-1/32"
+    },
+    {
+      "M_diag_shared": "59/128",
+      "graph": "L2(4)/Shrikhande",
+      "imbalance_G": "1/32",
+      "imbalance_Gc": "-1/32"
+    },
+    {
+      "M_diag_shared": "437/729",
+      "graph": "Schlafli",
+      "imbalance_G": "-1/162",
+      "imbalance_Gc": "1/162"
+    },
+    {
+      "M_diag_shared": "3207/5000",
+      "graph": "Higman-Sims",
+      "imbalance_G": "1/100",
+      "imbalance_Gc": "-1/100"
+    }
+  ],
+  "theorem_tag": "Theorem 1 (Exact Complement Sign-Flip Law for Off-Diagonal Cesaro Imbalance)"
+}

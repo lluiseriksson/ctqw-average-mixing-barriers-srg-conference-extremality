@@ -1,0 +1,36 @@
+{
+  "M_adj": "49/450",
+  "M_diag": "21/50",
+  "M_diag_excess_over_bound": "1/200",
+  "M_diag_lower_bound": "83/200",
+  "M_nonadj": "19/450",
+  "M_off_imbalance": "1/15",
+  "delta": 9,
+  "direct_10x10_projector_verified": true,
+  "integral_spectrum": true,
+  "is_conference": false,
+  "k": 3,
+  "lambda": 0,
+  "m_r": "5",
+  "m_s": "4",
+  "moment_line_c1": [
+    "-20/9",
+    "-16/9"
+  ],
+  "moment_line_c2": [
+    "-11/9",
+    "-25/9"
+  ],
+  "mu": 1,
+  "n": 10,
+  "name": "Petersen",
+  "off_diag_cesaro_uniform": false,
+  "r": 1,
+  "s": -2,
+  "theorem_tag": "Theorem 1 & 3 (Petersen Exact 10x10 Cesaro Matrix & UAM Interval)",
+  "uam_c3_interval": [
+    "-4/5",
+    "-11/16"
+  ],
+  "uam_polytope_nonempty": true
+}

@@ -1,0 +1,45 @@
+{
+  "all_transition_probs_exact_1_over_n": "1/16",
+  "hadamard_involution_unitary": true,
+  "ium_time": "pi/4",
+  "k": 5,
+  "n": 16,
+  "projector_idempotent": true,
+  "r": 1,
+  "s": -3,
+  "srg_invariants": {
+    "M_adj": "7/128",
+    "M_diag": "63/128",
+    "M_diag_excess_over_bound": "25/512",
+    "M_diag_lower_bound": "227/512",
+    "M_nonadj": "3/128",
+    "M_off_imbalance": "1/32",
+    "delta": 16,
+    "integral_spectrum": true,
+    "is_conference": false,
+    "k": 5,
+    "lambda": 0,
+    "m_r": "10",
+    "m_s": "5",
+    "moment_line_c1": [
+      "-4",
+      "-3"
+    ],
+    "moment_line_c2": [
+      "-3",
+      "-4"
+    ],
+    "mu": 2,
+    "n": 16,
+    "name": "Clebsch",
+    "off_diag_cesaro_uniform": false,
+    "r": 1,
+    "s": -3,
+    "uam_c3_interval": [
+      "-1",
+      "-1"
+    ],
+    "uam_polytope_nonempty": true
+  },
+  "theorem_tag": "Theorem 3 (Clebsch Graph Exact 16x16 IUM Hadamard Involution)"
+}

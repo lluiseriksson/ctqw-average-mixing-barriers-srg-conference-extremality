@@ -1,0 +1,71 @@
+{
+  "admissible_orders": [
+    243,
+    676
+  ],
+  "hits": [
+    {
+      "abs_bound_r": true,
+      "abs_bound_s": false,
+      "all_admissible": false,
+      "k": 21,
+      "krein_1": true,
+      "krein_2": true,
+      "lambda": 4,
+      "m_r": 42,
+      "m_s": 7,
+      "mu": 12,
+      "n": 50,
+      "r": 1,
+      "s": -9
+    },
+    {
+      "abs_bound_r": true,
+      "abs_bound_s": true,
+      "all_admissible": true,
+      "k": 110,
+      "krein_1": true,
+      "krein_2": true,
+      "lambda": 37,
+      "m_r": 220,
+      "m_s": 22,
+      "mu": 60,
+      "n": 243,
+      "r": 2,
+      "s": -25
+    },
+    {
+      "abs_bound_r": true,
+      "abs_bound_s": false,
+      "all_admissible": false,
+      "k": 120,
+      "krein_1": true,
+      "krein_2": false,
+      "lambda": 21,
+      "m_r": 280,
+      "m_s": 8,
+      "mu": 70,
+      "n": 289,
+      "r": 1,
+      "s": -50
+    },
+    {
+      "abs_bound_r": true,
+      "abs_bound_s": true,
+      "all_admissible": true,
+      "k": 315,
+      "krein_1": true,
+      "krein_2": true,
+      "lambda": 122,
+      "m_r": 630,
+      "m_s": 45,
+      "mu": 168,
+      "n": 676,
+      "r": 3,
+      "s": -49
+    }
+  ],
+  "integral_hits_count": 4,
+  "n_max": 1200,
+  "theorem_tag": "Theorem 2 (Exhaustive Non-Conference Off-Diagonal Uniform SRG Scan n <= 1200)"
+}

@@ -1,0 +1,104 @@
+{
+  "paper_id": "paper128-ctqw-average-mixing-barriers-srg-conference-extremality",
+  "author": "Lluis Eriksson",
+  "certificate_count": 16,
+  "zero_float_policy": "pure int and fractions.Fraction only",
+  "certificates": [
+    {
+      "file": "cert01_conference_extremality.json",
+      "sha256": "936c984caaf08c33f52ebc8f8ea7582c18e64dc8a51ca88ed546dd5597b3711b",
+      "bytes": 4218,
+      "theorem_tag": "Theorem 1 (Conference-Graph Cesaro Return Extremality & Off-Diagonal Uniformity)"
+    },
+    {
+      "file": "cert02_complement_sign_flip.json",
+      "sha256": "1a2409bbf0b4dc0217277b1971e16980567300b6eb9369c48be83f5f7d3423e4",
+      "bytes": 928,
+      "theorem_tag": "Theorem 1 (Exact Complement Sign-Flip Law for Off-Diagonal Cesaro Imbalance)"
+    },
+    {
+      "file": "cert03_infinite_t_family_atlas.json",
+      "sha256": "e7bd8a7668275bef48faed2d60e5ee45d26c8bd388fc8e58483ac7b1818e97df",
+      "bytes": 10469,
+      "theorem_tag": "Theorem 2 & 3 (Infinite Non-Conference Off-Diagonal Uniform Family t=1..12)"
+    },
+    {
+      "file": "cert04_exhaustive_diophantine_scan_1200.json",
+      "sha256": "9c3d5a8d5c71bbb064e043765ff38fdd1d3d83e0063ea9f60dfc0dd35eff7048",
+      "bytes": 1309,
+      "theorem_tag": "Theorem 2 (Exhaustive Non-Conference Off-Diagonal Uniform SRG Scan n <= 1200)"
+    },
+    {
+      "file": "cert05_ternary_golay_243.json",
+      "sha256": "b73ef8612bc691bb82f0e9c3b319e6a0890350251c72a51187805cc936f07c74",
+      "bytes": 720,
+      "theorem_tag": "Theorem 2 & 3 (Ternary Golay SRG(243,110,37,60) Off-Diagonal Uniformity vs UAM No-Go)"
+    },
+    {
+      "file": "cert06_clebsch_exact_ium.json",
+      "sha256": "6d2f6bdc954864ba06474e20a349cc2f611a703af297e325f0ca66732b671ecb",
+      "bytes": 924,
+      "theorem_tag": "Theorem 3 (Clebsch Graph Exact 16x16 IUM Hadamard Involution)"
+    },
+    {
+      "file": "cert07_l24_exact_ium.json",
+      "sha256": "d46e0c7ef04cbe36a0037bef66d2169c310d34da90de2b230bc434050f4dfd59",
+      "bytes": 913,
+      "theorem_tag": "Theorem 3 (L_2(4) Exact 16x16 IUM Hadamard Involution)"
+    },
+    {
+      "file": "cert08_shrikhande_exact_ium.json",
+      "sha256": "9c46ec04f370cd63b27d44a048dd146985db575f906edfe669f3c01e8df04d9f",
+      "bytes": 324,
+      "theorem_tag": "Theorem 3 (Shrikhande Non-Isomorphic Cospectral Twin Exact IUM)"
+    },
+    {
+      "file": "cert09_petersen_exact_10x10.json",
+      "sha256": "26ed95b68869d85c3ae76141f9be12a52ae7187d82f12af9ab0678d1805ef583",
+      "bytes": 713,
+      "theorem_tag": "Theorem 1 & 3 (Petersen Exact 10x10 Cesaro Matrix & UAM Interval)"
+    },
+    {
+      "file": "cert10_gq22_15.json",
+      "sha256": "39f708d6a8eb82d2a7bdeb94b3bdf17eb74b396c029a7cc33e2b1ea3b43f2bd8",
+      "bytes": 661,
+      "theorem_tag": "Theorem 1 & 3 (GQ(2,2) Feasible UAM Interval)"
+    },
+    {
+      "file": "cert11_schlafli_27.json",
+      "sha256": "74a67bc90c04f169677893eb0ddc6d01831bb58f507fb4caf6af36bc74a7bf13",
+      "bytes": 656,
+      "theorem_tag": "Theorem 1 & 3 (Schlafli Empty-Polytope UAM No-Go)"
+    },
+    {
+      "file": "cert12_schlafli_comp_27.json",
+      "sha256": "1f03bf87510522b923b3c51ce79417829a4e7a6cb521b1aac0b95718e3d62a94",
+      "bytes": 655,
+      "theorem_tag": "Theorem 1 & 3 (Schlafli Complement UAM No-Go)"
+    },
+    {
+      "file": "cert13_higman_sims_100.json",
+      "sha256": "519d5e48bdb5b3b8785b0d167702493e4baec7dcfa676b7209e8d8887d366130",
+      "bytes": 665,
+      "theorem_tag": "Theorem 1 & 3 (Higman-Sims Empty-Polytope UAM No-Go)"
+    },
+    {
+      "file": "cert14_triangular_t7_21.json",
+      "sha256": "fb81917c847cc06dc16691a65ce47726ea2dfdb2bffbc9981d06c71c2a903140",
+      "bytes": 681,
+      "theorem_tag": "Theorem 1 & 3 (Triangular Graph T(7) Mixing & UAM Analysis)"
+    },
+    {
+      "file": "cert15_srg_16_graph_mixing_atlas.json",
+      "sha256": "c97641104adb106f10dd7e8b75e7aa1949f7e72f9793ba1ac9b4b642ae8f1c71",
+      "bytes": 12236,
+      "theorem_tag": "Theorems 1-3 (Master 16-Graph Zero-Float SRG Mixing & UAM Atlas)"
+    },
+    {
+      "file": "cert16_master_summary_bounds.json",
+      "sha256": "ec15dbe83814b2f7590ba24fdf35fe22a0e09590c362ec6a92e3ba34c0183144",
+      "bytes": 388,
+      "theorem_tag": "Theorems 1-3 (Master Summary of Barriers, t-Family, and UAM Polytopes)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "M_adj": "14/19683",
+  "M_diag": "16295/19683",
+  "M_diag_excess_over_bound": "242/729",
+  "M_diag_lower_bound": "9761/19683",
+  "M_nonadj": "14/19683",
+  "M_off_imbalance": "0",
+  "delta": 729,
+  "integral_spectrum": true,
+  "is_conference": false,
+  "k": 110,
+  "lambda": 37,
+  "m_r": "220",
+  "m_s": "22",
+  "moment_line_c1": [
+    "-201/2",
+    "-20"
+  ],
+  "moment_line_c2": [
+    "-201/2",
+    "-20"
+  ],
+  "mu": 60,
+  "n": 243,
+  "name": "Ternary_Golay_243",
+  "off_diag_cesaro_uniform": true,
+  "r": 2,
+  "s": -25,
+  "theorem_tag": "Theorem 2 & 3 (Ternary Golay SRG(243,110,37,60) Off-Diagonal Uniformity vs UAM No-Go)",
+  "uam_c3_interval": [
+    "-1",
+    "-199/40"
+  ],
+  "uam_polytope_nonempty": false
+}

@@ -1,0 +1,449 @@
+{
+  "family": [
+    {
+      "M_adj": "7/1250",
+      "M_diag": "907/1250",
+      "M_diag_excess_over_bound": "49/200",
+      "M_diag_lower_bound": "2403/5000",
+      "M_nonadj": "7/1250",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": false,
+      "delta": 100,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 21,
+      "lambda": 4,
+      "m_r": "42",
+      "m_s": "7",
+      "max_c1_on_minus1_1": "-12",
+      "moment_line_c1": [
+        "-18",
+        "-6"
+      ],
+      "moment_line_c2": [
+        "-18",
+        "-6"
+      ],
+      "mu": 12,
+      "n": 50,
+      "name": "T_family_t1",
+      "off_diag_cesaro_uniform": true,
+      "r": 1,
+      "s": -9,
+      "t": 1,
+      "uam_c3_interval": [
+        "-1",
+        "-17/6"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "14/19683",
+      "M_diag": "16295/19683",
+      "M_diag_excess_over_bound": "242/729",
+      "M_diag_lower_bound": "9761/19683",
+      "M_nonadj": "14/19683",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 729,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 110,
+      "lambda": 37,
+      "m_r": "220",
+      "m_s": "22",
+      "max_c1_on_minus1_1": "-161/2",
+      "moment_line_c1": [
+        "-201/2",
+        "-20"
+      ],
+      "moment_line_c2": [
+        "-201/2",
+        "-20"
+      ],
+      "mu": 60,
+      "n": 243,
+      "name": "T_family_t2",
+      "off_diag_cesaro_uniform": true,
+      "r": 2,
+      "s": -25,
+      "t": 2,
+      "uam_c3_interval": [
+        "-1",
+        "-199/40"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "43/228488",
+      "M_diag": "199463/228488",
+      "M_diag_excess_over_bound": "2025/5408",
+      "M_diag_lower_bound": "455627/913952",
+      "M_nonadj": "43/228488",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 2704,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 315,
+      "lambda": 122,
+      "m_r": "630",
+      "m_s": "45",
+      "max_c1_on_minus1_1": "-253",
+      "moment_line_c1": [
+        "-295",
+        "-42"
+      ],
+      "moment_line_c2": [
+        "-295",
+        "-42"
+      ],
+      "mu": 168,
+      "n": 676,
+      "name": "T_family_t3",
+      "off_diag_cesaro_uniform": true,
+      "r": 3,
+      "s": -49,
+      "t": 3,
+      "uam_c3_interval": [
+        "-1",
+        "-7"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "146/2088025",
+      "M_diag": "1877201/2088025",
+      "M_diag_excess_over_bound": "2888/7225",
+      "M_diag_lower_bound": "1042569/2088025",
+      "M_nonadj": "146/2088025",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 7225,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 684,
+      "lambda": 283,
+      "m_r": "1368",
+      "m_s": "76",
+      "max_c1_on_minus1_1": "-1155/2",
+      "moment_line_c1": [
+        "-1299/2",
+        "-72"
+      ],
+      "moment_line_c2": [
+        "-1299/2",
+        "-72"
+      ],
+      "mu": 360,
+      "n": 1445,
+      "name": "T_family_t4",
+      "off_diag_cesaro_uniform": true,
+      "r": 4,
+      "s": -81,
+      "t": 4,
+      "uam_c3_interval": [
+        "-1",
+        "-1297/144"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "37/1166886",
+      "M_diag": "1069021/1166886",
+      "M_diag_excess_over_bound": "13225/31752",
+      "M_diag_lower_bound": "2332009/4667544",
+      "M_nonadj": "37/1166886",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 15876,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 1265,
+      "lambda": 544,
+      "m_r": "2530",
+      "m_s": "115",
+      "max_c1_on_minus1_1": "-1102",
+      "moment_line_c1": [
+        "-1212",
+        "-110"
+      ],
+      "moment_line_c2": [
+        "-1212",
+        "-110"
+      ],
+      "mu": 660,
+      "n": 2646,
+      "name": "T_family_t5",
+      "off_diag_cesaro_uniform": true,
+      "r": 5,
+      "s": -121,
+      "t": 5,
+      "uam_c3_interval": [
+        "-1",
+        "-1211/110"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "314/19140625",
+      "M_diag": "17767189/19140625",
+      "M_diag_excess_over_bound": "13122/30625",
+      "M_diag_lower_bound": "9565939/19140625",
+      "M_nonadj": "314/19140625",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 30625,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 2106,
+      "lambda": 929,
+      "m_r": "4212",
+      "m_s": "162",
+      "max_c1_on_minus1_1": "-3749/2",
+      "moment_line_c1": [
+        "-4061/2",
+        "-156"
+      ],
+      "moment_line_c2": [
+        "-4061/2",
+        "-156"
+      ],
+      "mu": 1092,
+      "n": 4375,
+      "name": "T_family_t6",
+      "off_diag_cesaro_uniform": true,
+      "r": 6,
+      "s": -169,
+      "t": 6,
+      "uam_c3_interval": [
+        "-1",
+        "-1353/104"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "211/22632992",
+      "M_diag": "21213595/22632992",
+      "M_diag_excess_over_bound": "47089/107648",
+      "M_diag_lower_bound": "45252531/90531968",
+      "M_nonadj": "211/22632992",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 53824,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 3255,
+      "lambda": 1462,
+      "m_r": "6510",
+      "m_s": "217",
+      "max_c1_on_minus1_1": "-2943",
+      "moment_line_c1": [
+        "-3153",
+        "-210"
+      ],
+      "moment_line_c2": [
+        "-3153",
+        "-210"
+      ],
+      "mu": 1680,
+      "n": 6728,
+      "name": "T_family_t7",
+      "off_diag_cesaro_uniform": true,
+      "r": 7,
+      "s": -225,
+      "t": 7,
+      "uam_c3_interval": [
+        "-1",
+        "-1576/105"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "182/32019867",
+      "M_diag": "30236267/32019867",
+      "M_diag_excess_over_bound": "39200/88209",
+      "M_diag_lower_bound": "16006667/32019867",
+      "M_nonadj": "182/32019867",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 88209,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 4760,
+      "lambda": 2167,
+      "m_r": "9520",
+      "m_s": "280",
+      "max_c1_on_minus1_1": "-8711/2",
+      "moment_line_c1": [
+        "-9255/2",
+        "-272"
+      ],
+      "moment_line_c2": [
+        "-9255/2",
+        "-272"
+      ],
+      "mu": 2448,
+      "n": 9801,
+      "name": "T_family_t8",
+      "off_diag_cesaro_uniform": true,
+      "r": 8,
+      "s": -289,
+      "t": 8,
+      "uam_c3_interval": [
+        "-1",
+        "-9253/544"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "343/93708050",
+      "M_diag": "89012723/93708050",
+      "M_diag_excess_over_bound": "123201/273800",
+      "M_diag_lower_bound": "187388723/374832200",
+      "M_nonadj": "343/93708050",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 136900,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 6669,
+      "lambda": 3068,
+      "m_r": "13338",
+      "m_s": "351",
+      "max_c1_on_minus1_1": "-6160",
+      "moment_line_c1": [
+        "-6502",
+        "-342"
+      ],
+      "moment_line_c2": [
+        "-6502",
+        "-342"
+      ],
+      "mu": 3420,
+      "n": 13690,
+      "name": "T_family_t9",
+      "off_diag_cesaro_uniform": true,
+      "r": 9,
+      "s": -361,
+      "t": 9,
+      "uam_c3_interval": [
+        "-1",
+        "-2167/114"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "842/341917081",
+      "M_diag": "326348501/341917081",
+      "M_diag_excess_over_bound": "92450/203401",
+      "M_diag_lower_bound": "170940051/341917081",
+      "M_nonadj": "842/341917081",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 203401,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 9030,
+      "lambda": 4189,
+      "m_r": "18060",
+      "m_s": "430",
+      "max_c1_on_minus1_1": "-16809/2",
+      "moment_line_c1": [
+        "-17649/2",
+        "-420"
+      ],
+      "moment_line_c2": [
+        "-17649/2",
+        "-420"
+      ],
+      "mu": 4620,
+      "n": 18491,
+      "name": "T_family_t10",
+      "off_diag_cesaro_uniform": true,
+      "r": 10,
+      "s": -441,
+      "t": 10,
+      "uam_c3_interval": [
+        "-1",
+        "-2521/120"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "169/98415000",
+      "M_diag": "94308469/98415000",
+      "M_diag_excess_over_bound": "267289/583200",
+      "M_diag_lower_bound": "196813801/393660000",
+      "M_nonadj": "169/98415000",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 291600,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 11891,
+      "lambda": 5554,
+      "m_r": "23782",
+      "m_s": "517",
+      "max_c1_on_minus1_1": "-11137",
+      "moment_line_c1": [
+        "-11643",
+        "-506"
+      ],
+      "moment_line_c2": [
+        "-11643",
+        "-506"
+      ],
+      "mu": 6072,
+      "n": 24300,
+      "name": "T_family_t11",
+      "off_diag_cesaro_uniform": true,
+      "r": 11,
+      "s": -529,
+      "t": 11,
+      "uam_c3_interval": [
+        "-1",
+        "-5821/253"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "1202/974251369",
+      "M_diag": "936734545/974251369",
+      "M_diag_excess_over_bound": "187272/405769",
+      "M_diag_lower_bound": "487094473/974251369",
+      "M_nonadj": "1202/974251369",
+      "M_off_imbalance": "0",
+      "abs_bound_satisfied": true,
+      "delta": 405769,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 15300,
+      "lambda": 7187,
+      "m_r": "30600",
+      "m_s": "612",
+      "max_c1_on_minus1_1": "-28811/2",
+      "moment_line_c1": [
+        "-30011/2",
+        "-600"
+      ],
+      "moment_line_c2": [
+        "-30011/2",
+        "-600"
+      ],
+      "mu": 7800,
+      "n": 31213,
+      "name": "T_family_t12",
+      "off_diag_cesaro_uniform": true,
+      "r": 12,
+      "s": -625,
+      "t": 12,
+      "uam_c3_interval": [
+        "-1",
+        "-10003/400"
+      ],
+      "uam_polytope_nonempty": false
+    }
+  ],
+  "theorem_tag": "Theorem 2 & 3 (Infinite Non-Conference Off-Diagonal Uniform Family t=1..12)"
+}

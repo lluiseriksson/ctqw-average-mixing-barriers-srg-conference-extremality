@@ -1,0 +1,559 @@
+{
+  "graphs": [
+    {
+      "M_adj": "4/25",
+      "M_diag": "9/25",
+      "M_diag_excess_over_bound": "0",
+      "M_diag_lower_bound": "9/25",
+      "M_nonadj": "4/25",
+      "M_off_imbalance": "0",
+      "delta": 5,
+      "integral_spectrum": false,
+      "is_conference": true,
+      "k": 2,
+      "lambda": 0,
+      "m_r": "2",
+      "m_s": "2",
+      "moment_line_c1": [
+        "-1/2",
+        "-1"
+      ],
+      "moment_line_c2": [
+        "-1/2",
+        "-1"
+      ],
+      "mu": 1,
+      "n": 5,
+      "name": "C_5",
+      "off_diag_cesaro_uniform": true,
+      "return_excess_over_uniform": "4/25",
+      "uam_c3_interval": [
+        "-1",
+        "1/2"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "2/27",
+      "M_diag": "11/27",
+      "M_diag_excess_over_bound": "0",
+      "M_diag_lower_bound": "11/27",
+      "M_nonadj": "2/27",
+      "M_off_imbalance": "0",
+      "delta": 9,
+      "integral_spectrum": true,
+      "is_conference": true,
+      "k": 4,
+      "lambda": 1,
+      "m_r": "4",
+      "m_s": "4",
+      "moment_line_c1": [
+        "-3/2",
+        "-2"
+      ],
+      "moment_line_c2": [
+        "-3/2",
+        "-2"
+      ],
+      "mu": 2,
+      "n": 9,
+      "name": "Paley(9)",
+      "off_diag_cesaro_uniform": true,
+      "r": 1,
+      "return_excess_over_uniform": "8/27",
+      "s": -2,
+      "uam_c3_interval": [
+        "-1",
+        "-1/4"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "49/450",
+      "M_diag": "21/50",
+      "M_diag_excess_over_bound": "1/200",
+      "M_diag_lower_bound": "83/200",
+      "M_nonadj": "19/450",
+      "M_off_imbalance": "1/15",
+      "delta": 9,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 3,
+      "lambda": 0,
+      "m_r": "5",
+      "m_s": "4",
+      "moment_line_c1": [
+        "-20/9",
+        "-16/9"
+      ],
+      "moment_line_c2": [
+        "-11/9",
+        "-25/9"
+      ],
+      "mu": 1,
+      "n": 10,
+      "name": "Petersen",
+      "off_diag_cesaro_uniform": false,
+      "r": 1,
+      "return_excess_over_uniform": "8/25",
+      "s": -2,
+      "uam_c3_interval": [
+        "-4/5",
+        "-11/16"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "8/169",
+      "M_diag": "73/169",
+      "M_diag_excess_over_bound": "0",
+      "M_diag_lower_bound": "73/169",
+      "M_nonadj": "8/169",
+      "M_off_imbalance": "0",
+      "delta": 13,
+      "integral_spectrum": false,
+      "is_conference": true,
+      "k": 6,
+      "lambda": 2,
+      "m_r": "6",
+      "m_s": "6",
+      "moment_line_c1": [
+        "-5/2",
+        "-3"
+      ],
+      "moment_line_c2": [
+        "-5/2",
+        "-3"
+      ],
+      "mu": 3,
+      "n": 13,
+      "name": "Paley(13)",
+      "off_diag_cesaro_uniform": true,
+      "return_excess_over_uniform": "60/169",
+      "uam_c3_interval": [
+        "-1",
+        "-1/2"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "19/450",
+      "M_diag": "107/225",
+      "M_diag_excess_over_bound": "8/225",
+      "M_diag_lower_bound": "11/25",
+      "M_nonadj": "61/1800",
+      "M_off_imbalance": "1/120",
+      "delta": 16,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 6,
+      "lambda": 1,
+      "m_r": "9",
+      "m_s": "5",
+      "moment_line_c1": [
+        "-27/8",
+        "-25/8"
+      ],
+      "moment_line_c2": [
+        "-25/8",
+        "-27/8"
+      ],
+      "mu": 3,
+      "n": 15,
+      "name": "GQ(2,2)",
+      "off_diag_cesaro_uniform": false,
+      "r": 1,
+      "return_excess_over_uniform": "92/225",
+      "s": -3,
+      "uam_c3_interval": [
+        "-1",
+        "-19/25"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "7/128",
+      "M_diag": "63/128",
+      "M_diag_excess_over_bound": "25/512",
+      "M_diag_lower_bound": "227/512",
+      "M_nonadj": "3/128",
+      "M_off_imbalance": "1/32",
+      "delta": 16,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 5,
+      "lambda": 0,
+      "m_r": "10",
+      "m_s": "5",
+      "moment_line_c1": [
+        "-4",
+        "-3"
+      ],
+      "moment_line_c2": [
+        "-3",
+        "-4"
+      ],
+      "mu": 2,
+      "n": 16,
+      "name": "Clebsch",
+      "off_diag_cesaro_uniform": false,
+      "r": 1,
+      "return_excess_over_uniform": "55/128",
+      "s": -3,
+      "uam_c3_interval": [
+        "-1",
+        "-1"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "7/128",
+      "M_diag": "59/128",
+      "M_diag_excess_over_bound": "9/512",
+      "M_diag_lower_bound": "227/512",
+      "M_nonadj": "3/128",
+      "M_off_imbalance": "1/32",
+      "delta": 16,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 6,
+      "lambda": 2,
+      "m_r": "6",
+      "m_s": "9",
+      "moment_line_c1": [
+        "-4",
+        "-3"
+      ],
+      "moment_line_c2": [
+        "-3",
+        "-4"
+      ],
+      "mu": 2,
+      "n": 16,
+      "name": "L2(4)/Shrikhande",
+      "off_diag_cesaro_uniform": false,
+      "r": 2,
+      "return_excess_over_uniform": "51/128",
+      "s": -2,
+      "uam_c3_interval": [
+        "-1",
+        "-1"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "10/289",
+      "M_diag": "129/289",
+      "M_diag_excess_over_bound": "0",
+      "M_diag_lower_bound": "129/289",
+      "M_nonadj": "10/289",
+      "M_off_imbalance": "0",
+      "delta": 17,
+      "integral_spectrum": false,
+      "is_conference": true,
+      "k": 8,
+      "lambda": 3,
+      "m_r": "8",
+      "m_s": "8",
+      "moment_line_c1": [
+        "-7/2",
+        "-4"
+      ],
+      "moment_line_c2": [
+        "-7/2",
+        "-4"
+      ],
+      "mu": 4,
+      "n": 17,
+      "name": "Paley(17)",
+      "off_diag_cesaro_uniform": true,
+      "return_excess_over_uniform": "112/289",
+      "uam_c3_interval": [
+        "-1",
+        "-5/8"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "302/11025",
+      "M_diag": "233/441",
+      "M_diag_excess_over_bound": "32/441",
+      "M_diag_lower_bound": "67/147",
+      "M_nonadj": "218/11025",
+      "M_off_imbalance": "4/525",
+      "delta": 25,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 10,
+      "lambda": 5,
+      "m_r": "6",
+      "m_s": "14",
+      "moment_line_c1": [
+        "-279/50",
+        "-98/25"
+      ],
+      "moment_line_c2": [
+        "-259/50",
+        "-108/25"
+      ],
+      "mu": 4,
+      "n": 21,
+      "name": "T(7)",
+      "off_diag_cesaro_uniform": false,
+      "r": 3,
+      "return_excess_over_uniform": "212/441",
+      "s": -2,
+      "uam_c3_interval": [
+        "-1",
+        "-229/196"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "14/625",
+      "M_diag": "289/625",
+      "M_diag_excess_over_bound": "0",
+      "M_diag_lower_bound": "289/625",
+      "M_nonadj": "14/625",
+      "M_off_imbalance": "0",
+      "delta": 25,
+      "integral_spectrum": true,
+      "is_conference": true,
+      "k": 12,
+      "lambda": 5,
+      "m_r": "12",
+      "m_s": "12",
+      "moment_line_c1": [
+        "-11/2",
+        "-6"
+      ],
+      "moment_line_c2": [
+        "-11/2",
+        "-6"
+      ],
+      "mu": 6,
+      "n": 25,
+      "name": "Paley(25)",
+      "off_diag_cesaro_uniform": true,
+      "r": 2,
+      "return_excess_over_uniform": "264/625",
+      "s": -3,
+      "uam_c3_interval": [
+        "-1",
+        "-3/4"
+      ],
+      "uam_polytope_nonempty": true
+    },
+    {
+      "M_adj": "26/625",
+      "M_diag": "321/625",
+      "M_diag_excess_over_bound": "32/625",
+      "M_diag_lower_bound": "289/625",
+      "M_nonadj": "6/625",
+      "M_off_imbalance": "4/125",
+      "delta": 25,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 8,
+      "lambda": 3,
+      "m_r": "8",
+      "m_s": "16",
+      "moment_line_c1": [
+        "-15/2",
+        "-4"
+      ],
+      "moment_line_c2": [
+        "-11/2",
+        "-6"
+      ],
+      "mu": 2,
+      "n": 25,
+      "name": "L2(5)",
+      "off_diag_cesaro_uniform": false,
+      "r": 3,
+      "return_excess_over_uniform": "296/625",
+      "s": -2,
+      "uam_c3_interval": [
+        "-1",
+        "-13/8"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "14/729",
+      "M_diag": "437/729",
+      "M_diag_excess_over_bound": "98/729",
+      "M_diag_lower_bound": "113/243",
+      "M_nonadj": "19/1458",
+      "M_off_imbalance": "1/162",
+      "delta": 36,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 10,
+      "lambda": 1,
+      "m_r": "20",
+      "m_s": "6",
+      "moment_line_c1": [
+        "-8",
+        "-9/2"
+      ],
+      "moment_line_c2": [
+        "-15/2",
+        "-5"
+      ],
+      "mu": 5,
+      "n": 27,
+      "name": "Schlafli_comp",
+      "off_diag_cesaro_uniform": false,
+      "r": 1,
+      "return_excess_over_uniform": "410/729",
+      "s": -5,
+      "uam_c3_interval": [
+        "-1",
+        "-14/9"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "19/1458",
+      "M_diag": "437/729",
+      "M_diag_excess_over_bound": "98/729",
+      "M_diag_lower_bound": "113/243",
+      "M_nonadj": "14/729",
+      "M_off_imbalance": "-1/162",
+      "delta": 36,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 16,
+      "lambda": 10,
+      "m_r": "6",
+      "m_s": "20",
+      "moment_line_c1": [
+        "-15/2",
+        "-5"
+      ],
+      "moment_line_c2": [
+        "-8",
+        "-9/2"
+      ],
+      "mu": 8,
+      "n": 27,
+      "name": "Schlafli",
+      "off_diag_cesaro_uniform": false,
+      "r": 4,
+      "return_excess_over_uniform": "410/729",
+      "s": -2,
+      "uam_c3_interval": [
+        "-1",
+        "-14/9"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "79/3528",
+      "M_diag": "225/392",
+      "M_diag_excess_over_bound": "169/1568",
+      "M_diag_lower_bound": "731/1568",
+      "M_nonadj": "37/3528",
+      "M_off_imbalance": "1/84",
+      "delta": 36,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 12,
+      "lambda": 6,
+      "m_r": "7",
+      "m_s": "20",
+      "moment_line_c1": [
+        "-77/9",
+        "-40/9"
+      ],
+      "moment_line_c2": [
+        "-68/9",
+        "-49/9"
+      ],
+      "mu": 4,
+      "n": 28,
+      "name": "Chang/T(8)",
+      "off_diag_cesaro_uniform": false,
+      "r": 4,
+      "return_excess_over_uniform": "211/392",
+      "s": -2,
+      "uam_c3_interval": [
+        "-1",
+        "-17/10"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "57/5000",
+      "M_diag": "3207/5000",
+      "M_diag_excess_over_bound": "121/800",
+      "M_diag_lower_bound": "9803/20000",
+      "M_nonadj": "7/5000",
+      "M_off_imbalance": "1/100",
+      "delta": 100,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 22,
+      "lambda": 0,
+      "m_r": "77",
+      "m_s": "22",
+      "moment_line_c1": [
+        "-33",
+        "-16"
+      ],
+      "moment_line_c2": [
+        "-28",
+        "-21"
+      ],
+      "mu": 6,
+      "n": 100,
+      "name": "Higman-Sims",
+      "off_diag_cesaro_uniform": false,
+      "r": 2,
+      "return_excess_over_uniform": "3157/5000",
+      "s": -8,
+      "uam_c3_interval": [
+        "-1",
+        "-2"
+      ],
+      "uam_polytope_nonempty": false
+    },
+    {
+      "M_adj": "14/19683",
+      "M_diag": "16295/19683",
+      "M_diag_excess_over_bound": "242/729",
+      "M_diag_lower_bound": "9761/19683",
+      "M_nonadj": "14/19683",
+      "M_off_imbalance": "0",
+      "delta": 729,
+      "integral_spectrum": true,
+      "is_conference": false,
+      "k": 110,
+      "lambda": 37,
+      "m_r": "220",
+      "m_s": "22",
+      "moment_line_c1": [
+        "-201/2",
+        "-20"
+      ],
+      "moment_line_c2": [
+        "-201/2",
+        "-20"
+      ],
+      "mu": 60,
+      "n": 243,
+      "name": "Ternary_Golay",
+      "off_diag_cesaro_uniform": true,
+      "r": 2,
+      "return_excess_over_uniform": "16214/19683",
+      "s": -25,
+      "uam_c3_interval": [
+        "-1",
+        "-199/40"
+      ],
+      "uam_polytope_nonempty": false
+    }
+  ],
+  "theorem_tag": "Theorems 1-3 (Master 16-Graph Zero-Float SRG Mixing & UAM Atlas)"
+}

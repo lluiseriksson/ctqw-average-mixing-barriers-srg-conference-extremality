@@ -1,0 +1,35 @@
+{
+  "M_adj": "302/11025",
+  "M_diag": "233/441",
+  "M_diag_excess_over_bound": "32/441",
+  "M_diag_lower_bound": "67/147",
+  "M_nonadj": "218/11025",
+  "M_off_imbalance": "4/525",
+  "delta": 25,
+  "integral_spectrum": true,
+  "is_conference": false,
+  "k": 10,
+  "lambda": 5,
+  "m_r": "6",
+  "m_s": "14",
+  "moment_line_c1": [
+    "-279/50",
+    "-98/25"
+  ],
+  "moment_line_c2": [
+    "-259/50",
+    "-108/25"
+  ],
+  "mu": 4,
+  "n": 21,
+  "name": "T(7)",
+  "off_diag_cesaro_uniform": false,
+  "r": 3,
+  "s": -2,
+  "theorem_tag": "Theorem 1 & 3 (Triangular Graph T(7) Mixing & UAM Analysis)",
+  "uam_c3_interval": [
+    "-1",
+    "-229/196"
+  ],
+  "uam_polytope_nonempty": false
+}

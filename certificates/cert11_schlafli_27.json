@@ -1,0 +1,35 @@
+{
+  "M_adj": "19/1458",
+  "M_diag": "437/729",
+  "M_diag_excess_over_bound": "98/729",
+  "M_diag_lower_bound": "113/243",
+  "M_nonadj": "14/729",
+  "M_off_imbalance": "-1/162",
+  "delta": 36,
+  "integral_spectrum": true,
+  "is_conference": false,
+  "k": 16,
+  "lambda": 10,
+  "m_r": "6",
+  "m_s": "20",
+  "moment_line_c1": [
+    "-15/2",
+    "-5"
+  ],
+  "moment_line_c2": [
+    "-8",
+    "-9/2"
+  ],
+  "mu": 8,
+  "n": 27,
+  "name": "Schlafli",
+  "off_diag_cesaro_uniform": false,
+  "r": 4,
+  "s": -2,
+  "theorem_tag": "Theorem 1 & 3 (Schlafli Empty-Polytope UAM No-Go)",
+  "uam_c3_interval": [
+    "-1",
+    "-14/9"
+  ],
+  "uam_polytope_nonempty": false
+}
